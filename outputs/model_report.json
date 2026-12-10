@@ -2,5 +2,5 @@
   "n_samples": 4437,
   "n_features": 7,
   "train_accuracy": 0.7576782192166808,
-  "test_accuracy": 0.4774774774774775
+  "test_accuracy": 0.4786036036036036
 }

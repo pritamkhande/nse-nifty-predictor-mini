@@ -1,9 +1,9 @@
 {
   "thresh": 0.6,
   "separation": 0.25,
-  "wins": 228,
-  "loss": 205,
-  "trades": 433,
-  "win_ratio_percent": 52.66,
+  "wins": 229,
+  "loss": 207,
+  "trades": 436,
+  "win_ratio_percent": 52.52,
   "fallback": false
 }
